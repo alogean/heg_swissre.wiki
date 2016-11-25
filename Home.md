@@ -30,6 +30,16 @@
 
 ## Les risques cyber
 
+### Definition 
+
+"Cyber risk" means any risk emanating from the use of electronic data and its transmission. This encompasses physical damage caused by cyber-attacks, loss or corruption of data and its financial consequences, fraud committed by misuse of data, as well as any liability arising from a failure to maintain the availability, integrity, and confidentiality of electronically stored information - be it related to individuals, companies, or governments.
+Cyber Risk Insurance addresses the first and third party risks associated with e-business, the Internet, networks and informational assets.
+
+
+Note on this definition:
+This definition is not intended to be used in wording or contractual documents. Its intention is merely to set the cyber topic into a consistent context for all Swiss Re employees dealing with the issue, be it from a regulatory, underwriting, or client management perspective. In particular, we consider cyber risk to also encompass material / physical damage, which is often provided in traditional coverages, as well as damage to (intangible) electronic data and liabilities arising therefrom, which is often only available through a specific policy.
+
+
 * http://media.swissre.com/documents/ZRH-16-09789-P1_Cyber+Publication_web1.pdf
 * http://www.cyberriskinternational.com/wp-content/uploads/2014/11/CRI-categories-infographic1.jpg
 * https://twitter.com/search?q=%23cyberrisk%20%40ecolix&src=typd
