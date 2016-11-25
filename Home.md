@@ -31,9 +31,11 @@
 ## Les risques cyber
 
 * http://media.swissre.com/documents/ZRH-16-09789-P1_Cyber+Publication_web1.pdf
-
 * http://www.cyberriskinternational.com/wp-content/uploads/2014/11/CRI-categories-infographic1.jpg
+* https://twitter.com/search?q=%23cyberrisk%20%40ecolix&src=typd
 
 ## Quantification du risque
+
+
 
 ## Calcul de prime
