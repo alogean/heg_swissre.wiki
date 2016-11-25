@@ -2,12 +2,12 @@
 
 ## Agenda
 
-### Introduction (9h - 9h15)
+### Introduction (9h30 - 9h45)
 * La réassurance et Swiss Re (5 min)
 * Etre "data scientist" chez Swiss Re (5 min)
 * Introduction du sujet (les risques cyber) (5 min)
 
-### Atelier 1 (9h15 - 12h) Design du produit et collecte de données
+### Atelier 1 (9h45 - 1145h) Design du produit et collecte de données
 * Etablir une cartographie des risques "cyber" (45 min)
 * Choix du produit et création de scénarios (30 min)
 * Collecte de données (90 min)
