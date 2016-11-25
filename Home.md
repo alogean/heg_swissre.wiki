@@ -7,17 +7,17 @@
 * Etre "data scientist" chez Swiss Re (5 min)
 * Introduction du sujet (les risques cyber) (5 min)
 
-### Atelier 1 (9h45 - 1145h) Design du produit et collecte de données
-* Etablir une cartographie des risques "cyber" (45 min)
-* Choix du produit et création de scénarios (30 min)
-* Collecte de données (90 min)
+### Atelier 1 (9h45 - 11h45) Design du produit et collecte de données
+* Etablir une cartographie des risques "cyber" (30 min) (3/30)
+* Choix du produit et création de scénarios (30 min) (3/30)
+* Collecte de données (60 min) (6/30)
 
 ### Atelier 2 (13h-16h) Construction du model et présentation du produit
-* Visualisation de la distribution des sinistres (60 min)
-* Calcul de valeurs moyennes annuelles (30 min)
-* Projection de développement (30 min)
-* Calcul de la prime et des réserves nécessaires (30 min)
-* Résumé du produit (à l'adresse du comité directeur) (30 min)  
+* Visualisation de la distribution des sinistres (60 min) (3/30)
+* Calcul de valeurs moyennes annuelles (30 min) (3/30)
+* Projection de développement (30 min) (3/30)
+* Calcul de la prime et des réserves nécessaires (30 min) (3/30)
+* Résumé du produit (à l'adresse du comité directeur) (30 min) (6/30) 
 
 
 ## Swiss Re
