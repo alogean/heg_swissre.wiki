@@ -1,6 +1,11 @@
 # Support de cours Médiation aux données
 
+## Swiss Re
+
+* https://fr.wikipedia.org/wiki/Swiss_Re
+
 ## Présentation de l'assurance et de son modèle d'affaire
+
 
 
 ## Les risques cyber
